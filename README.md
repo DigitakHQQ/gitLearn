@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm [Your Name]!
+# 👋 Hi there, I'm Haqaqa!
 
 🚀 **Programmer | Tech Enthusiast | Lifelong Learner**
 
